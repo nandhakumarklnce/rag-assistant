@@ -1,0 +1,1801 @@
+
+--- PAGE 1 ---
+SWIGGY
+Restaurant Partner Handbook
+A complete guide to working, operating and growing with Swiggy
+Version 1.0  |  December 2026
+For restaurant partners and their teams
+
+
+--- PAGE 2 ---
+Contents
+1. Welcome and Purpose of This Handbook
+3
+1.1 A Message of Welcome · 1.2 About Swiggy and Its Restaurant Partners · 1.3 Purpose and Scope of This Handbook · 1.4 Our
+Partnership Principles · 1.5 How to Use This Handbook · 1.6 Key Terms Used in This Handbook · 1.7 Important Notice About This
+Document
+2. Onboarding and Documentation
+7
+2.1 Overview of the Onboarding Journey · 2.2 Eligibility Requirements · 2.3 Documents You Will Need · 2.4 Step-by-Step Registration · 2.5
+Verification and Site Check · 2.6 Contract, Fees and Commercial Terms · 2.7 Menu Setup and Photography · 2.8 Training Your Team
+Before Go-Live · 2.9 Activation and Go-Live Review
+3. Using the Partner App and Dashboard
+11
+3.1 Why the App Matters · 3.2 Accounts, Logins and Access Levels · 3.3 Receiving and Handling Orders · 3.4 Managing Your Menu in the
+App · 3.5 Outlet Timings, Holidays and Temporary Closures · 3.6 Reports, Analytics and Statements · 3.7 Notifications, Updates and
+Staying Informed · 3.8 Troubleshooting Common App Problems
+4. Menu Management and Content Quality
+13
+4.1 The Menu as Your Shop Window · 4.2 Naming Items Clearly · 4.3 Writing Useful Descriptions · 4.4 Vegetarian and Non-Vegetarian
+Marking · 4.5 Pricing Principles · 4.6 Photographs That Sell · 4.7 Variants, Add-Ons and Combos · 4.8 Availability and Stock Management ·
+4.9 Allergen and Dietary Information · 4.10 Menu Review Routine
+5. Order Management and Kitchen Operations
+17
+5.1 The Life of an Order · 5.2 Accepting Orders Promptly · 5.3 Setting Realistic Preparation Times · 5.4 Kitchen Workflow During Rush
+Hours · 5.5 Order Accuracy and the Check-Before-Seal Routine · 5.6 When You Cannot Fulfil an Order · 5.7 Customer-Initiated
+Cancellations · 5.8 Delays and Their Causes · 5.9 Handling Special Orders and Bulk Requests · 5.10 Equipment, Printers and Devices ·
+5.11 Daily Opening and Closing Routine
+6. Food Safety, Hygiene and Packaging
+20
+6.1 Why Food Safety Comes First · 6.2 Legal Requirements · 6.3 Personal Hygiene of Staff · 6.4 Kitchen Cleanliness and Sanitation · 6.5
+Safe Storage and Temperature Control · 6.6 Preventing Cross-Contamination and Managing Allergens · 6.7 Cooking, Holding and Cooling
+Standards · 6.8 Packaging Standards · 6.9 Sustainable Packaging Practices · 6.10 Audits, Inspections and Corrective Action
+7. Coordination with Delivery Partners
+23
+7.1 Understanding the Delivery Partner's Role · 7.2 Preparing the Handover Area · 7.3 The Handover Process Step by Step · 7.4 Pickup
+Verification and Codes · 7.5 Handling Delays at Pickup · 7.6 Rejected or Missing Orders at Pickup · 7.7 Conduct Expected at the Outlet · 7.8
+Safety of Delivery Partners · 7.9 Self-Delivery and Pickup Orders
+8. Payments, Commissions and Settlements
+26
+8.1 How Money Moves on the Platform · 8.2 Commission and Service Fees · 8.3 Taxes, TCS and Deductions · 8.4 Packaging, Discounts
+and Other Items on Your Statement · 8.5 Settlement Cycles and Payout Timelines · 8.6 Reading Your Statement Line by Line · 8.7 Raising
+a Payment Query · 8.8 Refunds, Chargebacks and Disputes · 8.9 Financial Planning for Partners · 8.10 Fraud and Financial Safety
+9. Customer Experience, Ratings and Complaints
+30
+9.1 What Customers Really Want · 9.2 How Ratings Work · 9.3 Reading and Learning from Reviews · 9.4 Responding to Customers · 9.5
+Common Causes of Customer Complaints · 9.6 Handling Serious Complaints · 9.7 Refunds and Compensation · 9.8 Building a Culture of
+Hospitality · 9.9 Using Feedback to Improve Operations · 9.10 Protecting Customer Privacy
+10. Growth, Promotions and Visibility
+33
+10.1 How Visibility Works · 10.2 Offers and Discounts · 10.3 Advertising and Sponsored Placements · 10.4 Seasonal and Festival Planning ·
+10.5 Improving Conversion · 10.6 Cloud Kitchens and Virtual Brands · 10.7 Loyalty and Repeat Customers · 10.8 Menu Engineering for
+Delivery · 10.9 Measuring Growth · 10.10 Working with Your Account Manager
+11. Performance, Compliance and Conduct
+37
+11.1 Why Standards Exist · 11.2 Key Performance Indicators · 11.3 The Performance Review Process · 11.4 Warnings, Suspensions and
+Reinstatement · 11.5 Code of Conduct · 11.6 Anti-Bribery and Conflicts of Interest · 11.7 Fair Dealing and Fraud Prevention · 11.8 Data
+Protection and Confidentiality · 11.9 Intellectual Property and Brand Use · 11.10 Labour, Safety and Ethical Practices · 11.11 Ending the
+Partnership
+12. Safety, Business Continuity, Support and Escalation
+41
+12.1 Workplace Safety in the Kitchen · 12.2 Fire Safety · 12.3 First Aid and Medical Emergencies · 12.4 Handling Incidents Involving
+Delivery Partners or Customers · 12.5 Business Continuity Planning · 12.6 Power Cuts, Floods and Extreme Weather · 12.7 Support
+Channels · 12.8 Service Levels and Expected Response · 12.9 Escalation Matrix · 12.10 Grievance Redressal · 12.11 Speaking Up:
+Reporting Misconduct · 12.12 Feedback to Swiggy
+13. Appendices: Checklists, Questions and Glossary
+45
+A.1 Go-Live Checklist · A.2 Daily Opening Checklist · A.3 Daily Closing Checklist · A.4 Packing Check Before Sealing · A.5 Weekly Hygiene
+and Safety Checklist · A.6 Frequently Asked Questions · A.7 Glossary · A.8 Sample Incident Report Format · A.9 Sample Payment Query
+Format · A.10 Closing Note · A.11 Updates to This Handbook
+
+
+--- PAGE 3 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 3
+CHAPTER 1
+Welcome and Purpose of This Handbook
+1.1 A Message of Welcome
+Welcome to the Swiggy family of restaurant partners. Every day, thousands of
+kitchens, cafés, bakeries and cloud kitchens prepare meals that reach customers
+through the Swiggy platform. Behind each of those orders is a team of cooks, packers,
+managers and owners who take pride in feeding people well. This handbook has been
+written for you, the restaurant partner, so that you have a single reference for how to
+work with Swiggy, how to run your outlet smoothly on the platform and how to grow
+your business with confidence.
+We know that running a restaurant is demanding. Margins are tight, ingredients are
+perishable, peak hours are unforgiving and customers expect food that is hot, safe
+and accurate. Our goal is to make the platform side of your business simple and
+predictable, so that your energy stays focused on the food. The chapters that follow
+explain, in plain language, what to expect from Swiggy and what Swiggy expects from
+you.
+Please read this handbook fully when you join, share it with your outlet managers and
+kitchen leads, and keep a copy where your team can reach it during service. Treat it
+as a living guide: platform features, regulations and customer expectations change,
+and the handbook will be updated to reflect those changes.
+1.2 About Swiggy and Its Restaurant Partners
+Swiggy is an Indian technology platform that connects customers with restaurants
+and, increasingly, with other local merchants for food and everyday convenience. The
+platform brings together three groups of people: customers who place orders,
+restaurant partners who prepare the food, and delivery partners who carry it from the
+kitchen to the doorstep. Each group depends on the others, and the experience is only
+as strong as its weakest link.
+As a restaurant partner you are the most important link in this chain. Customers may
+remember the delivery partner who arrived quickly, but they will return because the
+food was delicious, correctly packed and exactly what they ordered. Swiggy provides
+the technology, demand, logistics network and support; you provide the menu, the
+cooking, the packaging and the hospitality that make customers come back.
+
+
+--- PAGE 4 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 4
+Restaurant partners on the platform come in many forms. Some are family-run
+eateries that have served their neighbourhood for decades. Some are growing
+multi-outlet chains with central kitchens and trained staff. Others are cloud kitchens
+that exist only to serve delivery customers. This handbook applies to all of them.
+Where a rule applies only to a particular kind of outlet, the text says so clearly.
+1.3 Purpose and Scope of This Handbook
+The purpose of this handbook is to give every restaurant partner a clear, consistent
+and practical understanding of how the partnership works. It covers the full journey of
+a partner, from the first registration and document checks through daily order
+handling, payments, quality standards, customer care and, when necessary, the end
+of the partnership.
+The handbook covers the following broad areas:
+• Onboarding, documentation and the steps required to go live on the platform.
+• Use of the partner app and dashboard for orders, menus, timings and reports.
+• Standards for menu content, photographs, pricing and item availability.
+• Order handling, kitchen workflow, preparation times and cancellations.
+• Food safety, hygiene and packaging requirements.
+• Coordination with delivery partners at the point of pickup.
+• Commissions, taxes, settlements and the resolution of payment queries.
+• Customer experience, ratings, reviews and complaint handling.
+• Growth tools such as offers, advertising and visibility programmes.
+• Performance expectations, compliance, conduct and data protection.
+• Safety, emergencies, business continuity and support channels.
+This handbook is a guide and does not replace the signed partner agreement, the
+platform terms and conditions or applicable law. If any statement in this handbook
+appears to conflict with your agreement or with the law, the agreement and the law
+prevail. If you are unsure, please contact partner support before acting.
+1.4 Our Partnership Principles
+Every rule in this handbook flows from a small number of principles. Understanding
+them will help you make good decisions in situations that no document can fully
+anticipate.
+
+
+--- PAGE 5 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 5
+Customer trust comes first. A customer who orders through Swiggy is trusting both of
+us to deliver safe food, at the promised price, in the promised time. Protecting that
+trust is more important than winning any single argument or saving any single order.
+Food safety is never negotiable. No promotion, deadline or rush hour justifies cutting
+corners on hygiene, storage or packaging. A single unsafe meal can harm a customer
+and damage the reputation of every partner on the platform.
+Transparency builds long partnerships. Accurate menus, honest availability, truthful
+preparation times and clear communication allow the whole system to plan properly.
+Surprises, in either direction, create cancelled orders and unhappy customers.
+Fairness applies to everyone. Swiggy aims to apply its policies consistently, to explain
+its decisions and to give partners a genuine opportunity to be heard. In return we ask
+partners to treat customers, delivery partners and Swiggy colleagues with respect.
+Continuous improvement is shared work. Performance data, customer feedback and
+support conversations are tools for getting better together, and not instruments for
+blame. The best partners use them every week.
+1.5 How to Use This Handbook
+The handbook is organised into thirteen chapters. You do not need to read them all at
+once, but we recommend that owners and managers read Chapters 1, 2, 5, 6 and 11
+in full during the first week, and that kitchen and counter staff read the sections on
+order handling, packaging and delivery handover that relate to their daily tasks.
+Each chapter is divided into numbered sections. Where a section describes a
+step-by-step process, the steps are listed in order. Where a section describes a
+standard, the standard is stated first and the reasons follow. Practical examples are
+included throughout, and the final chapter contains checklists, frequently asked
+questions and a glossary that you can print and display in your outlet.
+Wherever the handbook refers to a screen, button or menu in the partner app, the
+name used is the one most commonly seen at the time of writing. Application designs
+are updated from time to time, so the label on your screen may differ slightly. The
+underlying process remains the same.
+1.6 Key Terms Used in This Handbook
+The following terms appear repeatedly and are used consistently throughout the
+handbook.
+
+
+--- PAGE 6 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 6
+Partner or restaurant partner means the business, whether an individual proprietor,
+partnership, company or other legal entity, that has signed an agreement with Swiggy
+to list and sell food through the platform.
+Outlet means a single physical kitchen or restaurant location listed on the platform. A
+partner with three kitchens has three outlets, and each one is managed and evaluated
+separately.
+Partner app and dashboard mean the mobile application and web portal through
+which partners receive orders, manage menus, view reports and contact support.
+Delivery partner means the independent person who collects the order from the outlet
+and delivers it to the customer.
+Order means a request from a customer for one or more menu items, together with
+the associated payment, delivery address and instructions.
+Preparation time means the time, stated or estimated, between acceptance of an
+order and the moment it is ready for pickup.
+Settlement means the periodic payment of amounts due to the partner after deducting
+commissions, taxes, charges and adjustments.
+1.7 Important Notice About This Document
+This handbook is intended as a general guide to good practice for restaurant partners.
+Policies, charges, timelines and performance thresholds mentioned as examples are
+illustrative. The commercial terms that apply to your outlet, including commission
+rates, payment cycles and service levels, are those recorded in your partner
+agreement and the current schedule of charges available on your dashboard.
+Nothing in this handbook creates any new legal obligation or waives any right under
+your agreement. Swiggy may revise this handbook at any time, and the latest version
+published in the partner app will be treated as the current one. Partners are
+encouraged to review the handbook whenever they receive notice of a policy update.
+
+
+--- PAGE 7 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 7
+CHAPTER 2
+Onboarding and Documentation
+2.1 Overview of the Onboarding Journey
+Onboarding is the process by which a new restaurant becomes a live, order-ready
+outlet on the platform. A well-prepared partner can complete it quickly, while an
+incomplete application can wait for weeks. The journey has six stages: registration,
+document submission, verification, menu setup, activation and go-live review. Each
+stage is described in the sections that follow.
+Before you begin, set aside time with the people who hold the necessary information:
+the owner or authorised signatory, the person who manages accounts and the person
+who knows the menu best. Having all three present at the start avoids repeated
+back-and-forth and makes errors less likely.
+2.2 Eligibility Requirements
+To be listed on the platform an outlet must operate from a fixed, lawful premises that
+can be visited and verified. The business must hold the licences and registrations
+required by law for preparing and selling food, and it must be able to receive
+payments into a bank account held in the name of the business or proprietor.
+The outlet must be capable of preparing the food it lists, with adequate equipment,
+trained staff and storage. Outlets that operate only as a front for another kitchen, or
+that resell food prepared elsewhere without disclosure, are not eligible. Cloud kitchens
+and virtual brands are welcome, provided that the actual kitchen location and licence
+details are declared correctly.
+Swiggy reserves the right to decline or defer an application where the information
+provided is incomplete, inconsistent or cannot be verified, or where the outlet does not
+meet food safety or location requirements.
+2.3 Documents You Will Need
+The exact documents depend on the structure of your business and the rules of the
+state in which you operate, but the following are commonly required. Keep clear,
+legible digital copies ready before you start registration.
+• A valid food business licence or registration issued under the Food Safety and
+Standards Act, with the licence number clearly visible and the expiry date still in
+the future.
+
+
+--- PAGE 8 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 8
+• Goods and Services Tax registration details, where the business is registered for
+GST, including the legal name and address as they appear on the certificate.
+• The Permanent Account Number of the business or proprietor.
+• Bank account details, supported by a cancelled cheque or a recent bank statement
+showing the account holder name, account number and branch code.
+• Proof of identity and address of the owner or authorised signatory.
+• Proof of address of the outlet, such as a rent agreement, utility bill or ownership
+document.
+• Clear photographs of the outlet front, the kitchen and the packing area.
+• A complete menu with prices, in either a digital file or a clear photograph.
+Names must match across documents. A licence issued to one name, a bank account
+held in another and a GST certificate in a third are the most common reasons for
+verification delays. If your business name differs from the name on a document,
+prepare a short written explanation and supporting proof.
+2.4 Step-by-Step Registration
+Follow these steps in order for the smoothest result.
+• Step one: open the registration page or contact the partner onboarding team and
+create an account with a mobile number and email address that you control and
+will continue to use.
+• Step two: enter the legal and trading names of the business, the outlet address,
+the contact person and the cuisine type.
+• Step three: upload the documents listed above. Check each upload for readability
+before submitting; blurred or cropped images are rejected.
+• Step four: add bank details and confirm them. A small verification payment or
+name check may be performed.
+• Step five: submit the menu and set outlet timings.
+• Step six: review all information on the summary screen, accept the partner
+agreement and submit the application.
+Once submitted, you will receive an acknowledgement and a reference number.
+Quote this number in any communication about the application. Avoid submitting
+duplicate applications for the same outlet because this slows verification.
+
+
+--- PAGE 9 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 9
+2.5 Verification and Site Check
+After submission, the onboarding team reviews documents and may call you to
+confirm details. A representative may also visit the outlet to confirm that the premises,
+kitchen and licence match the application. The visit is a normal part of onboarding and
+not a sign of any concern.
+During the visit please have the licence displayed, the kitchen clean and accessible,
+the owner or manager present and the menu items you plan to sell available for
+inspection. The representative will check basic hygiene, storage conditions, packaging
+materials and the area where delivery partners will collect orders.
+If any gap is found, the representative will explain it and give a reasonable time to
+correct it. Common items include an expired or missing licence display, unlabelled
+storage containers, lack of a covered waste bin and absence of a clean, designated
+handover counter.
+2.6 Contract, Fees and Commercial Terms
+Before activation, you will be asked to review and accept the partner agreement. Read
+it carefully. The agreement sets out the commission or service fee, taxes, payment
+cycle, cancellation rules, service standards, liability, confidentiality, data protection
+and termination terms that apply to your outlet.
+If you do not understand any clause, ask the onboarding team to explain it in your
+preferred language before you accept. You may also wish to seek advice from your
+own accountant or lawyer. Acceptance in the app is treated as a binding signature, so
+it should be done by the owner or an authorised signatory and not delegated casually.
+Keep a downloaded copy of the accepted agreement and of any later amendments.
+Fee schedules can be revised with notice, and having a record helps resolve any later
+question about the terms in force on a particular date.
+2.7 Menu Setup and Photography
+A strong menu at launch has an outsized effect on early orders. Begin with a focused
+range of dishes that your kitchen can prepare consistently at speed, rather than
+uploading every item you have ever made. You can expand later when you
+understand your order patterns.
+Each item needs an accurate name, a short description, a price, a vegetarian or
+non-vegetarian marker and, ideally, a clear photograph. Photographs should show the
+
+
+--- PAGE 10 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 10
+actual food as it will be packed and delivered, in good natural light, on a clean
+background. Avoid images taken from the internet, which may mislead customers and
+breach copyright.
+Customisations such as portion sizes, spice levels and add-ons should be set up as
+variants and options instead of separate items, so that the menu remains easy to
+read. Chapter 4 describes menu standards in detail.
+2.8 Training Your Team Before Go-Live
+Before your first live order, make sure every person who will touch an order knows
+what to do. At minimum, the staff member who receives orders must be able to accept
+or reject an order, adjust preparation time and mark an order ready. Kitchen staff must
+understand how to read an order ticket, including customer notes and allergy
+information. Packing staff must know the packaging standards in Chapter 6.
+Hold a short rehearsal using test or sample orders. Time each step from acceptance
+to ready, and identify where the workflow slows down. A fifteen-minute rehearsal often
+exposes problems, such as a printer placed far from the pass or no clear spot for
+completed bags, that would otherwise cause delays on the first busy evening.
+2.9 Activation and Go-Live Review
+When documents are verified, the agreement is accepted and the menu is approved,
+your outlet is activated. Activation does not automatically mean the outlet will receive
+orders at full volume; visibility grows as the outlet builds a record of acceptance,
+accuracy and customer ratings.
+For the first few weeks, a member of the partner support team may check in to review
+early orders, resolve teething problems and answer questions. Use this period well.
+Report any menu errors immediately, check your first settlement statement carefully
+and ask about any charge you do not recognise.
+A short go-live checklist appears in Chapter 13. Complete it on the day of activation
+and keep a signed copy in your outlet file.
+
+
+--- PAGE 11 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 11
+CHAPTER 3
+Using the Partner App and Dashboard
+3.1 Why the App Matters
+The partner app and dashboard are the control room of your business on the platform.
+Orders arrive here, menu changes are made here, timings are set here and reports
+are read here. Almost every problem that partners face with cancellations, missed
+orders or wrong pricing can be traced back to how the app was set up or used. A few
+minutes of attention to the app each day pays back many times over.
+3.2 Accounts, Logins and Access Levels
+Each outlet is accessed through accounts tied to the contact details registered at
+onboarding. Large partners can create multiple users with different access levels, for
+example an owner who can view payments and edit all settings, a manager who can
+edit menus and timings, and a counter staff member who can only accept and update
+orders.
+Give each person their own login instead of sharing one password. Individual logins
+make it possible to see who changed what, and they allow you to remove access
+immediately when a staff member leaves. Never write passwords on notes stuck to
+the counter or share verification codes with anyone who calls claiming to be from
+Swiggy.
+If you change your registered mobile number or email address, update it in the app
+before the old one is disabled, because verification codes and important notices are
+sent to the registered contact.
+3.3 Receiving and Handling Orders
+When a customer places an order, the app alerts you with a sound and a visual
+notification. The alert continues until you act on it, so keep the device volume turned
+up and positioned where staff can hear and see it over kitchen noise. A tablet near the
+pass, with the volume at maximum and the screen kept awake, works better than a
+phone in a pocket.
+For each incoming order you can accept, adjust the preparation time or, in permitted
+circumstances, reject. The order screen shows the items, quantities, customisations,
+customer notes, order value and the identifiers you will need at handover. Read
+customer notes carefully. Instructions about allergies, spice levels and cutlery are
+
+
+--- PAGE 12 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 12
+among the most common sources of complaints when overlooked.
+After accepting, start preparation promptly and mark the order ready as soon as it is
+packed and sealed, not before. Marking an order ready too early causes the delivery
+partner to arrive and wait; marking it ready late makes the delivery system
+underestimate your true speed.
+3.4 Managing Your Menu in the App
+The menu section lets you add, edit, hide and reorder items without contacting
+support. You can change prices, descriptions, photographs, variants and add-ons,
+subject to the content standards in Chapter 4. Some changes take effect immediately,
+while others, particularly new items and photographs, may be reviewed first.
+Use the in-stock toggle every day. If you run out of a dish, mark it unavailable straight
+away so that customers cannot order it. This single habit prevents more cancellations
+than any other. At the start of each service, check that every item you can prepare is
+switched on, and at the end of service switch off anything you will not be able to
+supply tomorrow morning.
+3.5 Outlet Timings, Holidays and Temporary Closures
+Your outlet timings determine when customers can place orders. Set them to match
+when your kitchen is truly ready, not when your doors open. Allow time for preparation
+before the first order and stop taking orders early enough to complete and hand over
+the last meals before closing.
+For planned holidays, festivals or maintenance, schedule the closure in advance so
+that the outlet does not appear open and then cancel orders. For sudden closures,
+such as a power failure or a shortage of staff, switch the outlet to offline immediately
+and contact support if the closure is likely to last more than a few hours. Staying
+online while unable to serve is one of the most damaging things an outlet can do to its
+ranking and to customer trust.
+3.6 Reports, Analytics and Statements
+The dashboard provides reports on orders, sales, ratings, cancellations, delays and
+settlements. Make a habit of reviewing them at least weekly. Useful questions include
+which items sell the most, at what hours orders peak, how often orders are rejected or
+delayed, and what themes appear in low ratings.
+
+
+--- PAGE 13 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 13
+Download your settlement statements every cycle and compare them with your own
+records. Statements show order values, discounts borne by the partner, commissions,
+taxes, charges and adjustments, line by line. Chapter 8 explains how to read them
+and how to raise a query.
+3.7 Notifications, Updates and Staying Informed
+Swiggy communicates policy changes, new features, performance alerts and
+campaign invitations through in-app notifications, email and sometimes messages or
+calls. Do not ignore them. A notice about a revised charge or a mandatory
+documentation update often has a deadline, and missing it can lead to restrictions.
+Keep the app updated to the latest version, because older versions may lose features
+or stop receiving orders reliably. If a notification looks suspicious, for example asking
+you to share a password or pay money outside the platform, do not respond and
+report it to partner support using the official channels listed in Chapter 12.
+3.8 Troubleshooting Common App Problems
+If orders are not appearing, first check the internet connection and confirm that the
+outlet is online and within its timings. Restart the app, make sure notifications are
+allowed in the device settings and ensure that battery saver modes are not closing the
+app in the background. If the device is old or slow, consider replacing it, since a failing
+device can cost more in lost orders than a new one would cost to buy.
+If an item shows the wrong price, reload the menu and check whether a pending
+change is awaiting review. If a payment figure looks wrong, take a screenshot and
+note the order number before contacting support. Specific, documented queries are
+resolved faster than general complaints.
+CHAPTER 4
+Menu Management and Content Quality
+4.1 The Menu as Your Shop Window
+For a delivery customer, your menu is your entire restaurant. They cannot smell the
+kitchen, see the décor or talk to your staff. They judge you through item names,
+descriptions, photographs, prices and ratings. A menu that is clear, accurate and
+appetising earns clicks and repeat orders, while a confusing or inaccurate one
+produces cancellations, refunds and poor reviews.
+
+
+--- PAGE 14 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 14
+4.2 Naming Items Clearly
+Use names that a first-time customer will understand. Describe the dish in simple
+terms and avoid internal kitchen shorthand or abbreviations. A name such as Paneer
+Butter Masala is better than a code or a nickname known only to your staff. Where a
+dish has a regional or unusual name, add a short description so that customers know
+what to expect.
+Avoid capital letters used for emphasis, excessive punctuation, symbols and
+promotional words such as best or number one in item names. Do not include prices,
+offers or contact details in names or descriptions. Keep names consistent in spelling
+and format across the menu so that it appears professional.
+4.3 Writing Useful Descriptions
+A good description tells the customer what the dish contains, how it is prepared and,
+where relevant, its portion size and spice level. For example, a description might state
+that a biryani is made with basmati rice and bone-in chicken, served with raita and
+salan, and that it is medium spicy and suited to one person.
+Mention key ingredients that matter for dietary or religious reasons, such as nuts,
+dairy, gluten, eggs or alcohol used in cooking. Never claim that a dish is healthy,
+organic, sugar-free or made with a specific ingredient unless this is true and you can
+demonstrate it. Claims that mislead customers can lead to complaints, penalties and,
+in the case of health claims, regulatory action.
+4.4 Vegetarian and Non-Vegetarian Marking
+Every item must carry the correct vegetarian or non-vegetarian marker. This is a legal
+and ethical requirement and also a matter of deep importance to many customers. A
+dish that contains meat, fish, egg or any animal-derived ingredient not permitted in a
+vegetarian diet must be marked accordingly. Where eggs are used, many customers
+distinguish them from other non-vegetarian items, so follow the guidance shown in the
+menu tool.
+Be especially careful with items such as gravies prepared with meat stock, desserts
+containing gelatin and breads brushed with egg wash. If a vegetarian item is prepared
+on shared equipment with non-vegetarian items, say so in the description so that
+customers who care about this can make an informed choice.
+
+
+--- PAGE 15 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 15
+4.5 Pricing Principles
+Prices on the platform may differ from in-restaurant prices, but they must be fair,
+consistent and transparent. The price displayed must be the price charged, inclusive
+of any packaging charge that you have configured, with taxes shown as required by
+law. Do not add hidden charges at handover or ask customers to pay additional
+amounts outside the platform.
+Review your prices regularly in light of ingredient costs, commissions, packaging
+costs and competition. Raising prices after an item has become popular is permitted,
+but large or frequent changes can reduce conversion. Test changes gradually and
+track their effect on orders in your dashboard.
+4.6 Photographs That Sell
+Photographs are the single strongest influence on whether a customer chooses your
+dish. Use real images of the food as you serve it. Good photographs are sharp, evenly
+lit, well framed and free of distracting items. Shoot from slightly above for bowls and
+platters, and from the side for burgers, rolls and layered desserts.
+Do not use stock images, watermarked images, images showing logos of other
+businesses or photographs of food you do not actually sell. Keep photographs
+updated when recipes or packaging change. If a customer receives a dish that looks
+markedly different from the image, they will often request a refund, and the cost will
+frequently fall on the partner.
+4.7 Variants, Add-Ons and Combos
+Use variants for choices that change the size or form of the same dish, such as half
+and full portions, or regular and large. Use add-ons for optional extras such as extra
+cheese, a dip or a drink. Use combos for bundled meals. Organising choices this way
+keeps the menu short and prevents confusion.
+Set minimum and maximum selections sensibly so customers cannot order impossible
+combinations. Check that every variant has a correct price and that required choices,
+such as choice of bread with a curry, are marked as compulsory. Test the full ordering
+path on your own phone at least once for every new combo.
+
+
+--- PAGE 16 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 16
+4.8 Availability and Stock Management
+An item that appears available but cannot be supplied is the leading cause of
+partner-initiated cancellations. To prevent this, assign one person per shift to be
+responsible for stock availability. They should check key ingredients at the start of
+service, keep a running list of items about to run out and update the app as soon as
+any item is exhausted.
+Where you can predict demand, such as weekends, festivals and match nights,
+prepare extra stock of fast-moving items and reduce the menu to those you can
+reliably prepare quickly. A shorter menu with high availability performs better than a
+long menu with frequent stock-outs.
+4.9 Allergen and Dietary Information
+Customers with allergies depend on accurate information. Declare common allergens
+such as peanuts, tree nuts, milk, eggs, wheat, soy, fish and shellfish wherever they
+are present in an item. Do not state that a dish is free of an allergen unless you are
+certain that it contains none and that there is no cross-contact in your kitchen.
+If a customer writes an allergy note, treat it as a safety instruction and not as a
+preference. Confirm the item can be prepared safely, prepare it with clean utensils
+and surfaces, and package it separately. If you cannot guarantee safety, reject the
+order rather than risk harm.
+4.10 Menu Review Routine
+Schedule a menu review every month. Remove dishes that rarely sell and cost time to
+prepare. Check every item for correct price, photograph and description. Look at
+customer comments to identify items that are described inaccurately or disappoint.
+Compare your best-selling items with competitors and consider adding a small
+number of seasonal or limited-time dishes to keep the menu fresh.
+Keep a record of changes and the date they were made. If sales rise or fall sharply,
+this record helps you see which change was responsible.
+
+
+--- PAGE 17 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 17
+CHAPTER 5
+Order Management and Kitchen
+Operations
+5.1 The Life of an Order
+Every order follows the same path: the customer places it, the platform sends it to
+your outlet, you accept it, your kitchen prepares and packs it, a delivery partner
+collects it and the customer receives it. Delay or error at any point affects the whole
+chain, but the part you control, from acceptance to handover, is where most delivery
+problems begin or are prevented.
+A useful way to think about this is that the customer's clock starts the moment they
+pay. By the time the order reaches you, some of the promised time has already
+passed. Fast acceptance and accurate preparation times keep the promise realistic
+and protect the customer's experience.
+5.2 Accepting Orders Promptly
+Accept orders as soon as they arrive. Delays in acceptance leave the customer
+waiting without confirmation, delay the assignment of a delivery partner and increase
+the chance of automatic cancellation. As a working standard, aim to accept every
+order within one to two minutes. An outlet that routinely leaves orders unaccepted for
+long periods may be shown lower in search results.
+If your kitchen is too busy to take more orders safely, do not leave them unaccepted.
+Increase the preparation time for new orders or temporarily pause the outlet. Honest
+signalling of your capacity is always better than silent delay.
+5.3 Setting Realistic Preparation Times
+The preparation time you set tells the system when to send a delivery partner. If it is
+too short, the delivery partner will arrive early and wait, frustrating everyone and
+increasing cost. If it is too long, customers see long delivery estimates and may
+choose another outlet, or the food may go cold waiting.
+Base your time on actual performance. Track how long typical orders take at quiet,
+normal and peak periods, then adjust. A single dish such as a simple sandwich may
+take ten minutes, while a large biryani order may take twenty-five. Orders containing
+many different items take longer, since they involve several stations. When you are
+short-staffed or have a large order in progress, add time in the app before accepting
+
+
+--- PAGE 18 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 18
+the next order.
+5.4 Kitchen Workflow During Rush Hours
+Rush hours are the true test of your operation. A well-organised kitchen prepares for
+them in advance. Before the rush, complete prep work such as chopping, marinating,
+portioning and preparing sauces. Stock packaging materials at the packing station,
+charge devices, and confirm that every staff member knows their station.
+During the rush, assign a single person to oversee the flow of orders. This person
+reads each order, calls out items to the right stations, checks that nothing is missing
+and ensures that completed orders are sealed and placed in a designated pickup
+area. Group similar orders where possible, for example by preparing several portions
+of the same dish together, but never at the cost of letting any single order wait
+unreasonably.
+Avoid mixing dine-in and delivery priorities carelessly. Decide in advance how you will
+balance walk-in guests and platform orders, and give your team clear instructions. A
+restaurant that always sacrifices delivery orders during busy dine-in periods will see
+its ratings fall.
+5.5 Order Accuracy and the Check-Before-Seal Routine
+Missing items and wrong items are among the most common complaints. Prevent
+them with a simple routine. Before sealing any bag, a second person, or the packer
+themselves, should compare each item in the bag with the order ticket, reading it line
+by line. Check quantities, variants, sauces, cutlery and customisations. Then seal the
+bag and attach the order label or slip so it is clearly visible.
+For orders with several containers, place a printed or handwritten checklist on top. If a
+particular item is unavailable and cannot be supplied, do not substitute it silently.
+Contact the customer through the app where possible, or cancel in accordance with
+the policies in this chapter.
+5.6 When You Cannot Fulfil an Order
+Sometimes a partner cannot fulfil an order, for example because of an ingredient
+shortage, an equipment breakdown or a sudden rush. The correct response is to act
+early and communicate through the app. The earlier a rejection or cancellation is
+made, the less harm it causes to the customer, who can then reorder elsewhere
+without long delay.
+
+
+--- PAGE 19 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 19
+Repeated or late partner-initiated cancellations lower your performance score, may
+incur charges as described in your agreement and can reduce your visibility. A small
+number of genuine, well-documented cancellations is understood; a pattern is treated
+as a service problem that needs correcting. The best prevention is accurate stock
+management as described in Chapter 4.
+5.7 Customer-Initiated Cancellations
+Customers may cancel an order within a short window after placing it. After the food
+has been prepared, different rules apply, and the cost of the food may be passed on
+to the customer or shared according to the policy in force. If a customer cancels after
+you have begun preparation, report it correctly in the app and keep the food aside so
+that it can be handled as the policy requires.
+Never ask a delivery partner or customer to cancel an order in order to avoid your own
+responsibility. If you suspect that an order is fraudulent, such as one with an
+unreachable address or a repeated pattern of suspicious orders, report it to support
+and do not argue with the customer or delivery partner.
+5.8 Delays and Their Causes
+Delays can be caused by the kitchen, the delivery network or external conditions such
+as weather and traffic. Your responsibility is to prevent kitchen-side delays and to
+communicate when they occur. Common kitchen delays include too many orders
+accepted at once, missing ingredients discovered during preparation, equipment
+failure and incomplete packing at the time the delivery partner arrives.
+If you anticipate a delay beyond the stated preparation time, update the time in the
+app immediately so that the customer and the delivery partner can be informed. Do
+not wait until the delivery partner arrives and then announce a delay. Transparent,
+early updates keep customers calm and show that you are in control.
+5.9 Handling Special Orders and Bulk Requests
+Large orders, party orders and corporate orders require extra planning. Check that
+you can prepare the volume without disrupting regular orders, and set the preparation
+time accordingly. If a very large order arrives unexpectedly, you may contact support
+or the customer to agree a realistic pickup time or to decline.
+For special instructions such as no onions, extra spicy or birthday messages, make
+sure the instruction is written on the ticket where the person preparing the dish will see
+
+
+--- PAGE 20 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 20
+it. Instructions that cannot be followed should be reported rather than ignored.
+5.10 Equipment, Printers and Devices
+Check your tablet, phone, printer and connectivity before each service. Keep a spare
+power bank and a backup internet option such as a mobile hotspot. Keep a spare roll
+of printer paper at hand. Technical failures during service are rarely a surprise; they
+are usually the result of a device left uncharged, a cable that is damaged or a
+connection that was not tested.
+5.11 Daily Opening and Closing Routine
+A simple routine builds consistency. At opening, confirm that the outlet is switched on
+in the app, the stock list is updated, the hygiene checklist is complete, packaging is
+stocked and staff are briefed. At closing, switch off the outlet in the app, clear and
+sanitise stations, store food correctly, record wastage, note items to restock and
+review any complaints from the day.
+CHAPTER 6
+Food Safety, Hygiene and Packaging
+6.1 Why Food Safety Comes First
+Delivery adds time, temperature changes and handling between your kitchen and the
+customer's table. This makes food safety discipline even more important than in a
+dine-in restaurant. A meal that was perfectly safe when it left your counter can
+become unsafe if it is poorly packed, left to stand or contaminated in transit. Your
+responsibility is to prepare and pack food so that it remains safe for the entire
+expected delivery time.
+6.2 Legal Requirements
+All food businesses in India are required to comply with the Food Safety and
+Standards Act and the regulations made under it. Your licence or registration must be
+valid, displayed at the premises and renewed on time. Your licence number must be
+shown on the platform where required, and you must make sure that the information
+displayed remains correct.
+Beyond licensing, the regulations set out requirements for hygiene, sanitation,
+storage, labelling, water quality and staff health. Local authorities may inspect your
+premises, and you must cooperate with them. Swiggy may require proof of
+
+
+--- PAGE 21 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 21
+compliance, including inspection reports, and may suspend outlets that cannot
+demonstrate it.
+6.3 Personal Hygiene of Staff
+Everyone who handles food must maintain a high standard of personal hygiene. Staff
+should wash their hands thoroughly with soap and water before starting work, after
+using the toilet, after touching raw meat, eggs or waste, after handling money or
+phones and whenever hands become dirty. Nails should be short and clean, hair
+covered and jewellery minimal.
+Staff with symptoms such as fever, diarrhoea, vomiting, jaundice, infected wounds or
+severe cough must not handle food until they are well and, where required, cleared by
+a doctor. Provide a clear process for reporting illness without fear of penalty, because
+staff who hide illness put customers at risk.
+Provide clean uniforms or aprons, gloves where appropriate, masks or hair nets as
+required by your procedures and facilities for staff to wash and change. Do not allow
+smoking, chewing tobacco, eating or spitting in food preparation areas.
+6.4 Kitchen Cleanliness and Sanitation
+Clean as you work, not only at the end of the day. Surfaces, chopping boards, knives
+and equipment must be washed and sanitised between tasks, especially when
+switching between raw and cooked foods. Use food-safe sanitisers at the correct
+dilution and contact time. Floors, drains, hoods, filters and storage areas need
+scheduled deep cleaning, with a written timetable and a record of completion.
+Manage waste carefully. Use covered bins, empty them regularly and keep waste
+areas away from food preparation and storage. Arrange pest control through a
+licensed provider, keep records of visits and respond promptly to any signs of pests.
+Keep doors and windows screened where possible, and store food off the floor and
+away from walls.
+6.5 Safe Storage and Temperature Control
+Bacteria multiply rapidly in the temperature range between roughly five and sixty
+degrees Celsius. Keep cold foods cold and hot foods hot. Refrigerators should
+operate at or below five degrees Celsius and freezers at minus eighteen degrees or
+below, checked and recorded each day. Hot food intended to be held for service
+should be kept above sixty degrees Celsius until packed.
+
+
+--- PAGE 22 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 22
+Label every container with the name of the item and the date and time of preparation
+or opening. Follow first-in, first-out rotation so that older stock is used first. Store raw
+meat and fish below cooked and ready-to-eat items to prevent drips contaminating
+other food. Never refreeze thawed food unless it has been cooked in between, and
+discard any item that is past its date or has an unusual smell, colour or texture.
+6.6 Preventing Cross-Contamination and Managing Allergens
+Cross-contamination occurs when harmful bacteria or allergens move from one food,
+surface or utensil to another. Use separate boards, knives and containers for raw
+meat, vegetables and ready-to-eat items, and colour-code them if possible. Wash
+hands after handling raw ingredients. Never use the same cloth for wiping different
+surfaces.
+For allergy-sensitive orders, clean the work area, use fresh utensils and prepare the
+dish first, before other orders that may introduce allergens. Keep allergens such as
+nuts stored in sealed, clearly labelled containers away from other ingredients.
+6.7 Cooking, Holding and Cooling Standards
+Cook food thoroughly. Poultry, minced meat and reheated dishes should reach a core
+temperature of at least seventy-five degrees Celsius. Use a calibrated probe
+thermometer and record readings for high-risk items. Do not partially cook food and
+finish it later without cooling and storing it correctly.
+When cooling cooked food for later use, spread it in shallow containers so that it cools
+quickly, then refrigerate promptly. Reheat only the amount required, once. Food that
+has been in the temperature danger zone for more than a few hours in total should be
+discarded.
+6.8 Packaging Standards
+Packaging protects the food, keeps it at a suitable temperature and shows the
+customer that it has not been tampered with. Use clean, food-grade containers and
+bags of appropriate size and strength. Avoid reusing disposable packaging. Prefer
+leak-proof lids for gravies and curries, ventilated packaging for fried items that would
+otherwise turn soggy and separate compartments for items that should not mix, such
+as sauces and crisp foods.
+Seal every order with a tamper-evident seal, tape or sticker, so that any opening in
+transit would be obvious. Pack hot and cold items separately, put heavier items at the
+
+
+--- PAGE 23 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 23
+bottom of the bag and place liquids upright. Include cutlery and condiments only if
+ordered or as set out in the platform's sustainability settings.
+Place the order slip or label on the outside of the bag where it is clearly visible, and
+never inside where it cannot be read at handover. Branded stickers and bags are
+welcome and help customers remember you, as long as they follow the platform's
+guidelines.
+6.9 Sustainable Packaging Practices
+Customers increasingly care about the environmental impact of delivery. Where
+regulations allow, choose recyclable, compostable or reusable packaging. Avoid
+single-use plastics that are restricted by law. Offer the option to skip cutlery and
+condiments, and avoid oversized packaging that wastes material. Efficient packaging
+also tends to reduce cost.
+6.10 Audits, Inspections and Corrective Action
+Swiggy or authorised third parties may conduct hygiene audits, either announced or
+unannounced. Auditors check licences, kitchen cleanliness, storage, temperature
+records, staff hygiene, pest control and packaging practices. Results are recorded and
+shared with you.
+If an audit finds a shortfall, you will be asked to prepare a corrective action plan with
+deadlines. Minor findings can usually be fixed quickly. Serious findings, such as
+expired licences, evidence of pests or unsafe storage, may lead to immediate
+suspension until fixed. Respond to audit results quickly, keep photographic evidence
+of corrections and retain all audit reports for your records.
+CHAPTER 7
+Coordination with Delivery Partners
+7.1 Understanding the Delivery Partner's Role
+Delivery partners are independent individuals who collect orders from your outlet and
+deliver them to customers. They are not your employees and are not employees of
+Swiggy in the ordinary sense, but they are an essential part of the experience, and the
+way they are treated at your outlet shapes how efficiently they work. Most delivery
+partners are paid per delivery, so every minute spent waiting at your counter is a
+minute they cannot earn elsewhere.
+
+
+--- PAGE 24 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 24
+Treat delivery partners with courtesy and respect. A friendly attitude, a place to stand
+out of the sun or rain and a clear and quick handover create goodwill and often lead to
+better handling of your food.
+7.2 Preparing the Handover Area
+Set up a dedicated, clearly marked pickup area near the entrance, separate from
+dining areas and the kitchen. It should be clean, well lit, easy to find and large enough
+for several delivery partners at busy times. Provide a shelf or rack where sealed
+orders wait, arranged by order number, so that the right bag can be found in seconds.
+Keep the area free of clutter, spills and strong odours. If possible provide seating and
+drinking water. Display a notice explaining your handover process, including the
+requirement to verify the order number before collection.
+7.3 The Handover Process Step by Step
+A reliable handover has the same steps every time.
+• The delivery partner arrives and shows the order number, or the order
+identification code displayed in their app.
+• Your staff member finds the matching order and confirms the number, the
+customer's first name if displayed and the number of bags or containers.
+• The delivery partner checks that the order seems complete and securely sealed.
+They are not expected to open and inspect the contents.
+• Your staff member marks the order as handed over in the app, where required,
+and releases the order.
+Never hand over an order based only on a name or a description. Always match the
+identifier. Handing food to the wrong person causes loss, complaints and in some
+cases cost to the partner.
+7.4 Pickup Verification and Codes
+To protect against wrong pickups and fraud, the platform may use a code, a scan or a
+pickup identifier. Always ask the delivery partner for the order number or code
+displayed on their phone and verify it against the order screen or label. If the code
+does not match, do not hand over the food, and call support if the delivery partner
+insists.
+
+
+--- PAGE 25 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 25
+Beware of any person who claims to have come to collect an order without being able
+to show a valid identifier. Contact the platform before releasing food in such cases.
+Never share order details with anyone who asks without a legitimate reason.
+7.5 Handling Delays at Pickup
+If the order is not ready when the delivery partner arrives, tell them honestly and give
+a realistic estimate. Offer a place to wait and update the preparation time in the app.
+Avoid telling the delivery partner that the food will be ready in two minutes when it will
+take ten.
+Long waiting times at pickup are measured by the platform and are taken into account
+in performance evaluation. If a delivery partner has waited unusually long, the system
+may adjust their compensation, and the cost can be attributed to the outlet. Keeping to
+your stated preparation time is the best protection.
+7.6 Rejected or Missing Orders at Pickup
+If a delivery partner reports that an order is missing, check that you have the right
+order and that it has not already been handed to another person. Do not assume the
+delivery partner is mistaken. Check the app, confirm the status and, if necessary,
+remake the order promptly. If a mistake was made by your outlet, report it through the
+app so that the customer can be informed.
+If a delivery partner refuses to take an order because the packaging is damaged,
+unsealed or unsafe, accept that decision gracefully, repack the order and continue.
+They are protecting both themselves and the customer.
+7.7 Conduct Expected at the Outlet
+Partners and delivery partners are expected to treat one another with respect.
+Abusive language, harassment, discrimination, intimidation and any form of violence
+are unacceptable. Do not demand tips, additional payments or favours from delivery
+partners, and never retain their documents or equipment.
+If a dispute arises with a delivery partner, remain calm, avoid arguing in front of
+customers and report the matter to support with details such as the time, the order
+number and any witnesses. Do not take personal action against a delivery partner.
+Swiggy will investigate and act where required.
+
+
+--- PAGE 26 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 26
+7.8 Safety of Delivery Partners
+Delivery partners travel in all weather and traffic. Your outlet can contribute to their
+safety by keeping the pickup area dry and clear, handing over orders quickly and
+never pressuring them to ride faster. Do not ask them to carry additional parcels, to
+take cash or to deliver to locations different from those shown in the app.
+Report any unsafe condition at your premises that could harm a delivery partner, such
+as a slippery step, poor lighting or aggressive animals, and fix it promptly.
+7.9 Self-Delivery and Pickup Orders
+Some outlets may use their own riders for certain orders, where the platform allows it,
+and customers may sometimes collect orders directly. In these cases, the same
+standards of speed, safety, packaging and accuracy apply. Riders employed by you
+must be properly trained, insured where required and comply with traffic and labour
+laws.
+CHAPTER 8
+Payments, Commissions and
+Settlements
+8.1 How Money Moves on the Platform
+When a customer pays for an order, the money is collected by the platform. After the
+order is delivered, the platform calculates the amount due to you by taking the value of
+the food and any permitted charges, subtracting the commission, applicable taxes,
+charges for services you have chosen and any adjustments, and then pays the
+balance to your registered bank account on a regular cycle.
+Understanding each element of this calculation allows you to price correctly, check
+your statements and plan your cash flow. The details of rates and timelines are
+specified in your partner agreement and may differ from one partner to another.
+
+
+--- PAGE 27 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 27
+8.2 Commission and Service Fees
+The platform charges a commission or service fee for the services provided, which
+typically include customer acquisition, order processing, delivery coordination and
+customer support. The fee is usually a percentage of the order value and may vary
+depending on factors such as the type of outlet, the services selected and the city.
+The rate that applies to you is set out in the schedule of charges accompanying your
+agreement.
+Commissions are normally calculated on the value of the items before delivery fees
+and customer-side charges, but this depends on your agreement. If you are unsure
+which portion of an order is used to calculate commission, ask for a worked example
+from your account manager and keep it with your records.
+8.3 Taxes, TCS and Deductions
+Orders are subject to taxes under applicable law, such as Goods and Services Tax.
+Depending on how your business is registered and the rules that apply to e-commerce
+operators, tax may be collected and remitted by the platform, or by you, or in a
+combination. Some taxes may also be deducted at source and reported in your tax
+records.
+Keep your GST details up to date in the dashboard. Errors in registration numbers or
+business details can cause incorrect tax treatment and delay payment. Ask your
+accountant or tax adviser to review your statements and the tax certificates or
+statements provided by the platform, and keep them for the period required by law.
+8.4 Packaging, Discounts and Other Items on Your Statement
+Your settlement statement may include a number of items beyond the base order
+value. Packaging charges you have configured may be added. Discounts funded by
+you, such as an offer you chose to run, are deducted. Discounts funded by the
+platform are not deducted from your payment. Charges for advertising, promotional
+programmes or other services you have purchased appear as separate lines.
+Adjustments may arise from refunds, cancellations, complaints, penalties or
+corrections to earlier statements. Each adjustment should have a clear explanation
+and a reference to the order concerned. If an item has no explanation, ask for one.
+
+
+--- PAGE 28 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 28
+8.5 Settlement Cycles and Payout Timelines
+Settlements are made on a recurring schedule, such as weekly or at other intervals
+specified in your agreement. The statement for each cycle shows the orders included,
+the amount payable and the date of payment. Payments are made by bank transfer to
+the account registered at onboarding.
+If a payment is delayed, first check the statement to confirm that the cycle has ended
+and that your bank details are correct. Bank holidays, verification checks or disputed
+items can also affect timing. If the payment does not arrive by the stated date, contact
+support with the statement reference and the expected amount.
+8.6 Reading Your Statement Line by Line
+Download the statement in a spreadsheet format if possible. For each order, verify the
+order number, the date, the item total, the commission, any taxes and any discounts
+or adjustments. Add up the columns and compare the total with the payment received
+in your bank account.
+Check a sample of orders each week against your own order records. Pay particular
+attention to cancelled orders, refunded orders and orders with discounts, since these
+are the most common areas of difference. Keep statements and bank records
+together for each period so that any query can be investigated quickly.
+8.7 Raising a Payment Query
+If you believe a statement is incorrect, raise a query through the dashboard or support
+channel as soon as you find the error. Provide the statement date, the order number,
+the amount you expect, the amount shown and a short explanation of the difference,
+supported by a screenshot or a document if available.
+Queries should be raised within the time limit stated in your agreement. Support will
+investigate and respond within the committed timeline, and any correction will appear
+as an adjustment in a later statement. Keep a record of each query reference. If you
+are not satisfied with the outcome, use the escalation process described in Chapter
+12.
+
+
+--- PAGE 29 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 29
+8.8 Refunds, Chargebacks and Disputes
+When a customer complains about an order and a refund is granted, the cost may be
+borne by the platform, the delivery partner, the customer or the outlet, depending on
+the cause. Refunds for problems clearly within the partner's control, such as missing
+items, wrong items, spoiled food or incorrect preparation, are typically charged to the
+partner. Refunds for delivery problems are generally not.
+Where you disagree with a refund decision, you may submit evidence such as
+photographs of the packed order, preparation timestamps or the order ticket.
+Decisions are reviewed on the basis of the available evidence. Keeping good records
+at your outlet makes it far easier to contest an unfair charge.
+8.9 Financial Planning for Partners
+Treat the platform as one part of your overall business finances. Calculate your true
+margin on each item after commission, packaging and discounts. Do not price delivery
+items at the same level as dine-in without checking that they remain profitable. Keep a
+reserve for settlement timing differences and for periods of lower demand.
+Maintain separate and accurate accounting records for platform sales, and reconcile
+them with your bank statements monthly. Good records reduce errors, speed up
+disputes and make tax filing easier.
+8.10 Fraud and Financial Safety
+Never share your bank password, card details or verification codes with anyone.
+Swiggy will never ask for these. Be wary of anyone who offers to speed up your
+payments for a fee, or to give higher visibility in return for a personal payment. Report
+any such approaches to support immediately.
+Do not attempt to circumvent the platform by asking customers to pay outside the app
+or by directing them to your own channels in order to avoid commission. Doing so
+violates the agreement and can lead to suspension.
+
+
+--- PAGE 30 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 30
+CHAPTER 9
+Customer Experience, Ratings and
+Complaints
+9.1 What Customers Really Want
+Customers who order food through an app want a few simple things: that the order
+arrives on time, that it is complete and correct, that the food is hot or cold as it should
+be, that it tastes as promised and that, if something goes wrong, someone will put it
+right quickly. None of these expectations is unusual, yet each depends on dozens of
+small actions by your team. The partners who consistently meet them earn higher
+ratings, more repeat customers and stronger placement in the app.
+Remember that the customer cannot see your effort. They see only the result. A
+kitchen that worked hard in difficult conditions but sent a leaking bag with a missing
+item will be judged on that bag. This is why the discipline of checking, sealing and
+communicating is so valuable.
+9.2 How Ratings Work
+After delivery, customers are invited to rate the food and sometimes the delivery
+experience separately. Ratings are usually shown as a score out of five, averaged
+over a period or a number of recent orders, and displayed next to your outlet name.
+Higher ratings improve customer trust and the chance that a new customer will
+choose you.
+Because ratings are averages, a few poor ratings can pull down a score noticeably
+when the number of orders is small, and the effect fades as volume grows. This is why
+the first weeks after launch deserve special care. Focus on delivering excellent early
+orders, since these shape your initial rating and visibility.
+Ratings given for factors outside your control, such as late delivery caused by traffic,
+may sometimes be reviewed and excluded. You can report such ratings through the
+dashboard with supporting information, and the platform will assess them under its
+policy.
+
+
+--- PAGE 31 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 31
+9.3 Reading and Learning from Reviews
+Written reviews are a free source of feedback. Read them every day, if possible, and
+look for patterns rather than isolated complaints. If several customers mention that
+fries arrive soggy, the problem is likely packaging. If several mention that a dish is too
+salty, the recipe or the cook may need attention. If several mention missing items,
+your check-before-seal routine is failing.
+Share reviews with the team. Praise individuals who are mentioned positively,
+because recognition motivates staff. Where reviews describe a problem, discuss the
+cause in a constructive spirit, and agree on a change. Record the change and see
+whether ratings improve in the following weeks.
+9.4 Responding to Customers
+Where the platform allows partners to respond to reviews, do so politely and
+professionally. Thank customers for positive feedback in a short, genuine way. For
+criticism, acknowledge the issue, apologise where appropriate and explain what you
+are doing to fix it, without making excuses or arguing.
+Never respond with anger, sarcasm or personal comments. Do not reveal customer
+personal information, such as names or addresses, in a response. Do not offer
+compensation outside the platform, and do not ask customers to change or delete
+their reviews. A calm, respectful reply is read by many future customers, and it can
+improve their impression of you even when the original review was negative.
+9.5 Common Causes of Customer Complaints
+Experience across many partners shows that most complaints fall into a small number
+of categories:
+• Missing items or wrong items in the bag.
+• Food that is cold, soggy, spilled or visibly different from the photograph.
+• Portion size smaller than expected.
+• Taste or quality problems, such as under-seasoned or overcooked food.
+• Hygiene concerns, such as hair or foreign objects in food.
+• Instructions ignored, such as spice level, allergy notes or cutlery.
+• Long delays between ordering and delivery.
+
+
+--- PAGE 32 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 32
+Most of these are preventable by the routines described in earlier chapters. Use this
+list as the basis for a weekly review with your team.
+9.6 Handling Serious Complaints
+A small number of complaints are serious, for example claims of illness after eating,
+foreign objects such as insects or glass, or alleged allergic reactions. Treat each one
+as urgent. Report it to support immediately, preserve any information about the order,
+record when the food was prepared and by whom, and keep samples or ingredients
+from the same batch if possible and safe to do so.
+Cooperate fully with any investigation by Swiggy or the authorities. Do not dismiss the
+customer's complaint or attempt to contact them to pressure them. If the investigation
+finds a fault in your kitchen, correct it quickly and document the correction. Serious or
+repeated food safety complaints can lead to suspension, as described in Chapter 11.
+9.7 Refunds and Compensation
+When a customer's complaint is accepted, the platform may refund part or all of the
+order. The decision depends on the nature of the problem, evidence such as
+photographs supplied by the customer and the order history. Partners are not required
+to agree to every refund, but they are expected to cooperate with reasonable requests
+for information.
+The best way to reduce refunds is to avoid errors. The second best is to keep
+evidence. A photograph of each packed bag showing the sealed packaging and the
+label, taken before handover, can be very helpful in disputes about missing items or
+tampering. Many busy outlets adopt this as a standard habit.
+9.8 Building a Culture of Hospitality
+Even in a delivery business, hospitality matters. It shows in the way a hand-written
+note is added to a bag on a birthday order, in the care taken with a complicated
+customisation, in the honesty with which a shortage is communicated. Teams that
+take pride in these small touches deliver better results than those that treat delivery
+orders as anonymous tickets.
+Train every new employee to think of the person who will open the bag. Ask them to
+imagine a hungry customer on a rainy evening. Which details would make that
+person's evening better, and which mistakes would spoil it? This simple habit
+improves quality more than any rule.
+
+
+--- PAGE 33 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 33
+9.9 Using Feedback to Improve Operations
+Hold a short weekly meeting to review ratings, complaints, cancellations and delays.
+Choose one or two issues to focus on each week, rather than trying to fix everything
+at once. Assign an owner for each issue, agree on the action and review progress at
+the next meeting.
+Celebrate improvements. When the rating rises, when complaints fall or when a
+difficult weekend is handled well, tell the team. A positive culture of improvement is
+the most reliable foundation for long-term success on the platform.
+9.10 Protecting Customer Privacy
+Customers share their name, address and phone number only to receive their order.
+Use this information strictly for fulfilling the order. Do not contact customers for
+marketing, do not store their details for other purposes and do not share them with
+third parties. Do not photograph or post customers' orders or addresses on social
+media. Chapter 11 describes data protection duties in detail.
+CHAPTER 10
+Growth, Promotions and Visibility
+10.1 How Visibility Works
+Customers discover restaurants on the platform through search, category browsing,
+recommendations, offers and advertising. The order in which outlets appear depends
+on many factors. These typically include distance from the customer, the relevance of
+the outlet to the search, the quality of ratings, acceptance and cancellation rates,
+preparation speed, price competitiveness, customer preferences and any promotional
+placements.
+The exact ranking method is not published in full and changes as the platform
+improves. However, the broad lesson is stable: outlets that reliably accept orders,
+prepare food on time, deliver correct orders and receive good ratings are favoured,
+because they give customers a better experience. Improving fundamentals is
+therefore the best and cheapest growth strategy available.
+
+
+--- PAGE 34 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 34
+10.2 Offers and Discounts
+Discounts are a popular tool for attracting new customers and increasing order size.
+Offers may be funded by the partner, by the platform or jointly. Partner-funded offers
+reduce the amount you receive for each order, so they should be chosen carefully and
+measured against their results.
+Common types include percentage discounts, flat discounts, free delivery thresholds,
+free items with a minimum order, combo discounts and first-order offers. Choose
+offers that match your goals. If you want to increase average order value, a minimum
+order discount is useful. If you want to fill quiet periods, a time-limited discount during
+off-peak hours may help.
+Before launching an offer, calculate the margin on each affected item after
+commission, packaging and discount. An offer that attracts many orders but loses
+money on each is not a success. Set a clear start and end date and review results at
+the end.
+10.3 Advertising and Sponsored Placements
+The platform offers advertising products that can place your outlet or items more
+prominently in search results or on the home screen. Advertising is paid for on terms
+described in the relevant programme, for example per click, per order or per day. It
+can be useful for new outlets, for launching new items or for increasing visibility at a
+specific time.
+Advertising works best when the basics are strong. Paying to attract customers to a
+menu with poor photographs, slow preparation or frequent stock-outs will waste
+money and may harm your rating. Fix these first. Start with a modest budget, test it
+and track the return before increasing it. Review reports regularly and stop campaigns
+that do not produce acceptable results.
+10.4 Seasonal and Festival Planning
+Demand on the platform shifts with the calendar. Festivals, holidays, exams, sporting
+events and weather all influence what customers order and when. Plan ahead for
+these. Prepare special menus, stock extra ingredients, rehearse staffing and adjust
+preparation times. Consider limited-time dishes that match the occasion and create a
+reason for customers to try you.
+
+
+--- PAGE 35 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 35
+For major festivals, order volumes may rise sharply for short periods. Ensure that your
+kitchen can handle them, since a surge of orders that you cannot serve will damage
+ratings. It is better to restrict the menu or pause the outlet briefly than to accept more
+orders than you can safely handle.
+10.5 Improving Conversion
+Conversion measures the proportion of customers who view your menu and then
+place an order. Improving it means making your offering more attractive and easier to
+choose. Check that your top items appear first, that photographs are appealing, that
+prices are fair, that popular combos are highlighted and that descriptions are clear.
+Remove items that attract attention but disappoint, because they harm your rating.
+Examine your dashboard for the points at which customers leave. If many customers
+view an item but few order it, the price, photograph or description may need work. If
+many add items to their cart but do not complete the order, consider whether delivery
+time, minimum order value or total cost is discouraging them.
+10.6 Cloud Kitchens and Virtual Brands
+Some partners operate several brands from the same kitchen. This model can work
+well when it uses the kitchen's capacity efficiently, but it requires care. Each brand
+must be listed accurately, with its own menu, name and photographs, and the actual
+kitchen location and licence must be disclosed correctly. The food must be prepared
+to the standard promised, and brands must not make false claims about ingredients,
+origin or preparation.
+Do not create multiple listings for the same food in order to occupy more space in
+search results, and do not use another business's name or branding without
+permission. Duplicate or misleading listings can lead to removal.
+10.7 Loyalty and Repeat Customers
+Repeat customers are the most valuable customers, because they cost little to attract
+and tend to order more. Encourage them through consistently good food, accurate
+orders and small gestures such as a handwritten thank-you, a small complimentary
+item on special occasions or a loyalty offer within the programmes provided by the
+platform.
+Do not use customer contact details obtained through orders to market outside the
+platform. Respect customer privacy and the rules in your agreement. Use the tools the
+
+
+--- PAGE 36 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 36
+platform provides to reach customers in approved ways.
+10.8 Menu Engineering for Delivery
+Dishes that sell well in a restaurant do not always sell well, or travel well, in delivery.
+Some foods, such as fried items, thin-crust pizza or ice cream, lose quality rapidly in
+transit. Others, such as biryanis, curries, rolls and rice bowls, hold up well. Review
+your menu from the point of view of delivery. Keep items that travel well and are
+profitable, redesign or repackage items that suffer, and remove those that cannot be
+delivered with acceptable quality.
+Consider creating delivery-specific items, such as meal boxes, combos for one, family
+packs and snack platters, which fit the way customers order online. Price them to give
+good value to the customer and a healthy margin to you.
+10.9 Measuring Growth
+Set clear goals for your outlet, such as increasing orders per day, raising the average
+rating, reducing cancellations or improving the share of repeat customers. Measure
+these on the dashboard every week and every month. Compare periods, but account
+for seasonal changes.
+When you try something new, change one thing at a time so that you can see what
+caused any difference. Record each experiment, whether an offer, a photograph
+change or a new item, with the date and the results. Over time this record becomes a
+valuable guide to what works for your outlet.
+10.10 Working with Your Account Manager
+Depending on the size of your business, you may have an account manager or a
+regional contact. Use this relationship. Share your goals, ask about upcoming
+campaigns, discuss performance and raise concerns early. Account managers can
+often suggest improvements based on data from similar outlets, and they can help
+resolve problems more quickly than the general support channel.
+Prepare for meetings with data from your dashboard and a short list of questions.
+Treat recommendations as a starting point and test them against your own knowledge
+of your customers.
+
+
+--- PAGE 37 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 37
+CHAPTER 11
+Performance, Compliance and Conduct
+11.1 Why Standards Exist
+Swiggy sets performance and conduct standards for restaurant partners so that every
+customer has a dependable experience, regardless of which outlet they choose. The
+standards protect customers, protect honest partners from being undercut by those
+who cut corners and protect the reputation of the platform on which all partners
+depend. They are applied through performance measurement, audits, reviews and,
+where necessary, corrective action.
+11.2 Key Performance Indicators
+Your outlet is measured on a set of indicators, which are shown on your dashboard.
+Examples include:
+• Order acceptance rate: the share of orders you accept.
+• Cancellation rate: the share of orders cancelled by the partner.
+• Preparation time accuracy: how closely actual preparation matches the stated
+time.
+• Order accuracy: the share of orders without missing or wrong items.
+• Customer rating: the average food rating.
+• Complaint rate: the number of complaints per hundred orders.
+• Hygiene audit score: the result of inspections.
+• Availability: how consistently the outlet is online during its stated timings.
+Thresholds are communicated in your agreement and on the dashboard. As an
+illustration, an outlet might be expected to keep partner-initiated cancellations below a
+small percentage of orders and to maintain a rating above a stated minimum. Check
+the thresholds that apply to you.
+11.3 The Performance Review Process
+Performance is reviewed regularly, usually weekly and monthly, using the data from
+the platform. Where an outlet falls below a threshold, it may receive an alert, an
+invitation to discuss the matter and a recommended action plan. The purpose of the
+review is to help the partner improve, and most issues are resolved at this stage.
+
+
+--- PAGE 38 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 38
+If performance remains below standard, more formal steps may follow, including a
+written warning, reduced visibility, temporary suspension or, in serious or repeated
+cases, termination of the agreement. You will be told the reason for any action and the
+steps required to restore good standing, and you will have the opportunity to respond.
+11.4 Warnings, Suspensions and Reinstatement
+A warning is a formal notice that a standard has not been met. It will explain what
+happened, the evidence and the improvement expected within a stated period.
+Respond promptly, explain any circumstances, and submit your improvement plan. A
+warning that is addressed properly is rarely repeated.
+A suspension temporarily removes the outlet from the platform. It may be applied for
+serious breaches, such as a major food safety failure, fraud, repeated misconduct or
+loss of a required licence. During suspension, you will be told what must be done to
+be reinstated. Reinstatement is considered once the actions are complete and
+verified, and may include a follow-up audit.
+11.5 Code of Conduct
+All partners and their staff are expected to act honestly, lawfully and respectfully. In
+particular, you must:
+• Provide accurate information about your business, menu, prices, licences and
+operations.
+• Comply with all applicable laws, including food safety, labour, tax and consumer
+protection law.
+• Treat customers, delivery partners, Swiggy employees and other partners with
+courtesy and dignity.
+• Avoid discrimination on the basis of religion, caste, gender, disability, region or any
+other protected characteristic.
+• Refrain from harassment, threats, abuse and violence of any kind.
+• Not offer or accept bribes, kickbacks or improper benefits.
+• Not manipulate ratings, reviews, orders or rankings, including by creating fake
+orders or reviews.
+• Not use the platform for any unlawful purpose.
+Breach of the code can lead to action up to and including termination.
+
+
+--- PAGE 39 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 39
+11.6 Anti-Bribery and Conflicts of Interest
+Partners must not give or promise money, gifts, hospitality or any other benefit to any
+Swiggy employee, contractor or representative in order to obtain an advantage or
+influence a decision. Likewise, partners must not accept payment from third parties for
+improper actions affecting the platform. If anyone requests a bribe or improper
+payment from you, refuse and report it to Swiggy through the official channels or the
+whistleblower route in Chapter 12.
+Declare any personal or family relationship with a Swiggy employee that could create
+a conflict of interest, for example where a relative works in the team that manages
+your account. Open disclosure protects everyone.
+11.7 Fair Dealing and Fraud Prevention
+Fraud harms honest partners and customers alike. Prohibited behaviour includes
+creating fictitious orders, manipulating payments, claiming refunds improperly,
+misusing promotional offers, impersonating other outlets, altering ingredients or
+origins contrary to the menu and colluding with others to exploit the system.
+The platform uses automated monitoring and manual review to detect unusual
+patterns. If an investigation is opened, cooperate and provide the records requested.
+Fraud may result in suspension, recovery of money, termination and, where
+appropriate, referral to law enforcement authorities.
+11.8 Data Protection and Confidentiality
+In the course of using the platform you will handle personal information about
+customers and delivery partners, such as names, phone numbers, addresses and
+order details. You must treat this information as confidential, use it only to fulfil orders,
+protect it against loss and unauthorised access and not share it with anyone who does
+not need it. You must comply with the Digital Personal Data Protection Act and any
+other applicable data protection law.
+Practical measures include restricting access to the dashboard to those who need it,
+using strong, unique passwords, logging out of shared devices, not leaving printed
+order slips lying around and shredding or securely disposing of old ones. If you
+suspect that data has been lost, stolen or misused, report it to Swiggy without delay.
+Information about Swiggy's systems, pricing, strategies, unreleased features and
+other non-public matters is confidential. Do not disclose it to competitors or the public
+
+
+--- PAGE 40 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 40
+without written permission.
+11.9 Intellectual Property and Brand Use
+Your menu, photographs and brand remain your property, and you grant the platform
+the licence to display them for the purposes of the service. You must ensure that you
+have the right to use everything you upload. Do not upload images, text or logos
+belonging to others without permission.
+Swiggy's name, logo and brand materials may be used only as permitted by the brand
+guidelines or your agreement. Do not suggest that Swiggy endorses your food or
+business beyond what is true. Do not use Swiggy's name in a misleading manner, for
+example to suggest that a discount or product is offered by Swiggy when it is not.
+11.10 Labour, Safety and Ethical Practices
+You are responsible for treating your own staff fairly and lawfully. This includes paying
+at least the minimum wages required, respecting working-hour limits, providing safe
+working conditions, not employing children, not using forced labour and respecting the
+rights of employees under applicable law. Partners who are found to engage in
+serious violations may be suspended or removed.
+Provide your employees with training on hygiene, safety and conduct. Create a way
+for them to raise concerns safely. A well-treated team prepares better food, makes
+fewer mistakes and stays longer.
+11.11 Ending the Partnership
+Either party may end the partnership in accordance with the termination terms of the
+agreement. Swiggy may terminate with notice for convenience as provided, or
+immediately for serious breaches such as fraud, repeated food safety failures, loss of
+licence or unlawful conduct. A partner may choose to leave by giving notice as
+required.
+On termination, the outlet will be removed from the platform, pending orders will be
+handled according to the agreement, and final settlements will be made after adjusting
+any amounts due. Return or delete any confidential materials, close your accounts
+and keep records for the period required by law. Disputes about termination are
+handled through the process in your agreement.
+
+
+--- PAGE 41 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 41
+CHAPTER 12
+Safety, Business Continuity, Support and
+Escalation
+12.1 Workplace Safety in the Kitchen
+A kitchen contains heat, sharp tools, wet floors, gas, electricity and heavy equipment.
+Injuries are common where safety is neglected. Every outlet should have basic safety
+practices, taught to every employee and checked regularly. Keep floors clean and dry,
+use non-slip mats in wet areas, store knives safely, label hot surfaces and provide
+heat-resistant gloves. Provide proper footwear and make sure that lifting of heavy
+items is done safely.
+Maintain gas connections, cylinders and appliances according to the supplier's
+instructions and local regulations. Check hoses for wear, store cylinders upright in
+ventilated spaces and never use damaged equipment. Have electrical wiring
+inspected periodically, avoid overloaded sockets and keep water away from electrical
+equipment. Provide good lighting and ventilation in all work areas.
+12.2 Fire Safety
+Fire is among the most serious risks in any kitchen. Install fire extinguishers of the
+correct type, place them where they are visible and accessible and inspect them as
+required. Train staff in how to use them. Keep exits clear and marked, and display an
+evacuation plan. Clean grease from hoods, ducts and filters regularly, since
+accumulated grease is a major fire hazard.
+Hold a fire drill at least twice a year. Make sure every employee knows how to raise
+the alarm, where to assemble and how to contact the fire service. Never use water on
+an oil or electrical fire. In a serious fire, life comes first: evacuate people, call the
+emergency number and do not attempt to save stock or equipment.
+12.3 First Aid and Medical Emergencies
+Keep a well-stocked first aid box in an accessible place, check it every month and
+replace expired items. Train at least one person on each shift in basic first aid,
+including treatment of cuts, burns, choking and fainting. Display emergency numbers
+prominently, including those of the nearest hospital and ambulance service.
+Record every injury, however small, with the date, the person, the cause and the
+action taken. If an injury is serious, seek medical help immediately and inform Swiggy
+
+
+--- PAGE 42 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 42
+if a delivery partner or customer was involved at your premises.
+12.4 Handling Incidents Involving Delivery Partners or Customers
+If a delivery partner or customer is injured, threatened or harassed at your premises,
+take care of their immediate safety first. Offer help, call emergency services if needed
+and keep the area safe. Then report the incident to Swiggy through the partner app or
+support line, giving the time, place, the people involved and a factual description.
+Preserve any relevant evidence, such as camera footage, and do not alter or delete it.
+Cooperate with any investigation. Do not take the law into your own hands, and do not
+make public statements on social media about the incident.
+12.5 Business Continuity Planning
+Disruptions such as power cuts, equipment failure, staff shortages, floods, strikes,
+supply problems and system outages are inevitable. A simple continuity plan helps
+you respond calmly and protect customers. Write down, in one or two pages, what you
+will do in the most likely disruptions, who is responsible and whom to call.
+Useful measures include a backup power source for key equipment and devices, a
+second internet connection, a list of alternative suppliers, cross-training of staff so that
+absence of one person does not halt the kitchen, and a clear rule for when to take the
+outlet offline. Review the plan every year and after any major disruption.
+12.6 Power Cuts, Floods and Extreme Weather
+During a power cut, protect refrigerated and frozen food by keeping doors closed. If
+power is not restored within a safe period, discard food that has been above safe
+temperatures for too long. Take the outlet offline in the app if you cannot cook or pack
+safely.
+In heavy rain, floods or extreme heat, the safety of staff and delivery partners must
+come first. Do not push delivery partners to travel in unsafe conditions. Switch the
+outlet offline if your premises are flooded or inaccessible. After floods, clean and
+sanitise thoroughly and discard any food that has touched flood water before
+resuming service.
+
+
+--- PAGE 43 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 43
+12.7 Support Channels
+Swiggy provides several ways to reach partner support. The partner app and
+dashboard include a help section where you can view common questions, raise a
+ticket and track its progress. A support line and email contact are available during
+specified hours, and urgent issues involving safety or live orders can be escalated
+through the channel indicated in the app. Your account manager, if you have one, is a
+further source of help.
+For the fastest resolution, use the channel suited to the problem. Use in-app tickets for
+matters that need records, such as payment queries and menu issues. Use the urgent
+line for live operational problems such as a delivery partner not arriving or a safety
+incident. Provide the outlet name, the order number and a clear description. Keep the
+ticket reference for follow-up.
+12.8 Service Levels and Expected Response
+Support teams aim to acknowledge tickets promptly and to resolve them within target
+timelines that vary by the type of issue. Urgent operational issues are handled in
+minutes, menu and content changes in a few days and complex payment
+investigations may take longer. The timelines applicable to you are shown in the help
+section.
+If you have not received a reply within the stated time, add a note to the ticket instead
+of opening a new one, since duplicates slow down the process. Respond quickly to
+any request for more information, because a ticket waiting for your reply cannot move
+forward.
+12.9 Escalation Matrix
+If your issue is not resolved satisfactorily at the first level, you may escalate it. A
+typical escalation path has three levels. The first level is the standard support ticket.
+The second is the senior support team or your account manager, who can review the
+history and coordinate across departments. The third is the grievance officer or the
+designated head of partner operations, who reviews unresolved or serious matters.
+When escalating, summarise the history briefly, state the outcome you are seeking
+and attach the evidence. Keep a respectful tone. Escalation is meant for situations
+where a genuine error or delay has occurred, and not to pressure staff. The contact
+details of each level are shown on the dashboard and are updated as the structure
+changes.
+
+
+--- PAGE 44 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 44
+12.10 Grievance Redressal
+Swiggy has a grievance redressal mechanism in accordance with law. If you have a
+complaint that has not been resolved through ordinary support, you may submit it in
+writing to the grievance officer, whose name and contact details are published on the
+platform. The grievance will be acknowledged within the period required by law and
+addressed within the stated timeline.
+State your complaint clearly, with dates, references and documents. You will receive a
+written response explaining the decision. If you remain dissatisfied, your agreement
+describes further options for resolving disputes, which may include discussion,
+mediation or arbitration, and you may always seek independent legal advice.
+12.11 Speaking Up: Reporting Misconduct
+If you witness or experience behaviour that violates the code of conduct, such as
+bribery, fraud, harassment, discrimination or unsafe practices, you are encouraged to
+report it. Reports can be made through the support channels or the confidential
+reporting route described on the platform. Reports made in good faith will be taken
+seriously, and retaliation against those who report is prohibited.
+Provide as much detail as possible, including dates, places, people involved and any
+evidence. You may ask that your identity be kept confidential, and Swiggy will protect
+it to the extent possible while carrying out a fair investigation.
+12.12 Feedback to Swiggy
+Your experience helps improve the platform. Swiggy welcomes suggestions about
+features, policies, tools and support. Share feedback in the app, through your account
+manager or in partner surveys and meetings. The most useful feedback is specific,
+includes examples and explains the effect on your business.
+
+
+--- PAGE 45 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 45
+CHAPTER 13
+Appendices: Checklists, Questions and
+Glossary
+A.1 Go-Live Checklist
+Complete this checklist on the day your outlet is activated. Tick each item and keep a
+signed copy.
+• The food licence is valid and displayed at the premises, and its number is correct
+on the platform.
+• GST and PAN details are verified in the dashboard.
+• The bank account is verified and the first settlement date is known.
+• The menu is complete, with correct prices, vegetarian markers, descriptions and
+photographs.
+• Outlet timings are set to match the kitchen's real readiness.
+• At least two staff members are trained to accept and update orders.
+• Tablet or phone is charged, connected and set to maximum volume.
+• Printer, if used, is tested and has paper.
+• Packaging, seals, labels, cutlery and condiments are stocked.
+• The handover area is marked, clean and ready.
+• A test order has been processed from acceptance to handover.
+• Emergency numbers and the support helpline are displayed.
+A.2 Daily Opening Checklist
+• Switch on the outlet in the app and confirm timings.
+• Update stock: switch on all items that can be prepared and switch off those that
+cannot.
+• Check that hands, uniforms and personal hygiene are in order for all staff.
+• Check refrigerator and freezer temperatures and record them.
+• Check labels, dates and quality of stored food, and discard anything unsafe.
+• Sanitise surfaces, boards and equipment.
+• Stock packaging, seals, labels, cutlery and condiments at the packing station.
+
+
+--- PAGE 46 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 46
+• Brief staff on specials, expected rush hours and any shortages.
+• Test the device, volume and internet connection.
+A.3 Daily Closing Checklist
+• Switch the outlet offline in the app at the correct time.
+• Complete and hand over all remaining orders.
+• Clean and sanitise all surfaces, equipment, floors and drains.
+• Store food correctly, with labels and dates, and discard what must be thrown away.
+• Empty bins and clear waste from the premises.
+• Record wastage and items to be restocked.
+• Review complaints, cancellations and delays from the day.
+• Switch off gas and electrical equipment as required and lock the premises.
+A.4 Packing Check Before Sealing
+• Compare each item in the bag with the order ticket, line by line.
+• Check quantities, variants and add-ons.
+• Check customer notes, spice level and allergy instructions.
+• Confirm sauces, cutlery and condiments if ordered.
+• Check that lids are tight and liquids upright.
+• Separate hot and cold items.
+• Apply a tamper-evident seal.
+• Attach the order slip or label on the outside.
+• Place the bag in the designated pickup area in order-number sequence.
+A.5 Weekly Hygiene and Safety Checklist
+• Deep clean hoods, filters, drains and storage areas.
+• Check pest control records and look for any signs of pests.
+• Inspect fire extinguishers, first aid box and emergency exits.
+• Check gas hoses, cylinders and electrical connections.
+• Review staff health and hygiene practices, and give feedback.
+• Calibrate or check thermometers and refrigeration equipment.
+
+
+--- PAGE 47 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 47
+• Review the waste management arrangements.
+• Confirm that licences, certificates and audit reports are up to date.
+A.6 Frequently Asked Questions
+How long does onboarding take? It depends on the completeness of your documents
+and the speed of verification. Partners who submit clear documents with matching
+names usually complete the process faster. Check the status in the app and respond
+quickly to any request for more information.
+Can I change my menu prices at any time? Yes, within the rules in this handbook and
+your agreement. Some changes take effect immediately and others are reviewed.
+Avoid very frequent changes, and make sure the price displayed is the price you
+charge.
+What should I do if I run out of an item? Mark it unavailable in the app straight away. If
+an order that contains it has already been accepted, contact the customer or cancel
+promptly, as described in Chapter 5.
+What happens if I reject too many orders? Frequent rejections and cancellations affect
+your performance score and your visibility. Use accurate availability and preparation
+times so that you accept only what you can fulfil.
+How are delays at the restaurant measured? The platform compares the time you
+indicated with the time at which the order was actually ready and picked up. Keep
+preparation times realistic to avoid problems.
+Who pays for a refund? It depends on the reason. Refunds for errors in your kitchen,
+such as missing or wrong items, are usually charged to the partner. Refunds for
+delivery problems are usually not. Evidence helps in disputes.
+When will I receive my payment? Payments follow the cycle in your agreement. The
+statement shows the period and the date of payment. If it is late, check the statement
+and bank details, then contact support.
+Can I ask customers to order directly from me to avoid commission? No. Directing
+platform customers to order outside the platform breaches the agreement and may
+lead to suspension.
+What if a customer claims they got sick from my food? Report it to support
+immediately, preserve information about the order and batch, cooperate with the
+
+
+--- PAGE 48 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 48
+investigation and review your food safety practices.
+What should I do if I disagree with a rating? Use the dashboard to report ratings that
+were clearly caused by factors outside your control, with an explanation. Ratings that
+concern food quality or service remain.
+How do I add another outlet? Contact your account manager or the onboarding team.
+Each outlet is registered separately with its own licence and verification.
+How do I temporarily close my outlet? Switch it offline in the app, or schedule the
+closure in advance. For long closures, inform support so that your account is
+managed properly.
+What if a delivery partner behaves badly? Stay calm, avoid confrontation and report
+the incident with details through the app or support line. Do not take action yourself.
+What should I do if I suspect fraud? Do not confront the person involved. Report it to
+support, share the order details and wait for guidance.
+How do I stop my staff from making errors with orders? Use the check-before-seal
+routine, train all staff, assign roles during rush hours and review errors in a weekly
+meeting.
+Can I use the Swiggy logo in my restaurant? Only in the ways allowed by the brand
+guidelines or your agreement. Do not suggest endorsement beyond the facts.
+A.7 Glossary
+Account manager: a Swiggy representative assigned to support a partner's growth
+and resolve issues.
+Add-on: an optional extra item that a customer can add to a dish.
+Audit: a structured inspection of an outlet's hygiene, safety and compliance.
+Availability: the extent to which an outlet is online and able to serve during its timings.
+Combo: a bundle of items sold together, often at a combined price.
+Commission: the fee charged by the platform as a share of the order value.
+Conversion: the share of customers who view a menu and then place an order.
+Dashboard: the web portal for managing the outlet, viewing reports and contacting
+support.
+
+
+--- PAGE 49 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 49
+Delivery partner: the independent person who collects and delivers orders.
+Escalation: the process of raising an unresolved issue to a higher level.
+FSSAI: the Food Safety and Standards Authority of India, which regulates food
+businesses.
+GST: Goods and Services Tax, the indirect tax on goods and services in India.
+Handover: the moment the packed order is passed to the delivery partner.
+KPI: key performance indicator, a measure of how well an outlet is performing.
+Outlet: a single physical kitchen or restaurant listed on the platform.
+Preparation time: the time between accepting an order and its readiness for pickup.
+Settlement: the periodic payment of amounts due to the partner.
+Tamper-evident seal: a seal that shows visibly if the package has been opened.
+Variant: a version of a dish that differs in size or form, such as half or full portion.
+A.8 Sample Incident Report Format
+Use the following headings when you report an incident to Swiggy or record one for
+your own files. Write clearly and stick to facts.
+• Date, time and location of the incident.
+• Name and role of the person reporting.
+• Names or identifiers of everyone involved, including any delivery partner and order
+number.
+• A factual description of what happened, in order.
+• Injuries, damage or loss that resulted.
+• Immediate action taken and by whom.
+• Witnesses and any available evidence such as photographs or camera footage.
+• Follow-up required and the person responsible.
+A.9 Sample Payment Query Format
+When you raise a payment query, include the following so that support can resolve it
+quickly.
+• Outlet name and partner identifier.
+
+
+--- PAGE 50 ---
+SWIGGY  |  Restaurant Partner Handbook
+Swiggy Restaurant Partner Handbook
+Page 50
+• Settlement period and statement reference.
+• Order number or numbers affected.
+• Amount you expected and amount shown.
+• A short explanation of why you believe there is a difference.
+• Supporting evidence, such as screenshots or bank records.
+A.10 Closing Note
+Thank you for being a restaurant partner with Swiggy. Your kitchen is where the
+customer's experience begins, and your care, skill and hospitality make every order
+worthwhile. We hope that this handbook helps you run your outlet with confidence and
+pride. We will keep improving it with your feedback, and we look forward to growing
+together.
+A.11 Updates to This Handbook
+This handbook is reviewed regularly. Updates may be made when laws change, when
+platform features are introduced or retired, when standards are improved or when
+partner feedback shows that a section can be made clearer. Significant changes will
+be announced through the partner app and by email, and the latest version will always
+be available in the help section of the dashboard.
+Please check the version number on the title page whenever you refer to the
+handbook, and make sure that the printed copy in your outlet matches the current
+version. Where a change affects your agreement, the agreement's own process for
+amendments will apply. If you notice an error, an unclear instruction or a topic that is
+missing, tell your account manager or write to partner support, so that the next edition
+can be improved for everyone.
+
